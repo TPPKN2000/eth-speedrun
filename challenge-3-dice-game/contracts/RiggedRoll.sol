@@ -1,4 +1,6 @@
 pragma solidity >=0.8.0 <0.9.0; //Do not change the solidity version as it negatively impacts submission grading
+
+import "hardhat/console.sol";
 //SPDX-License-Identifier: MIT
 
 import "./DiceGame.sol";
